@@ -1,0 +1,11 @@
+{
+  "name": "voice-ai-agent",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node tool.js"
+  },
+  "dependencies": {
+    "openai": "^5.0.0"
+  }
+}
